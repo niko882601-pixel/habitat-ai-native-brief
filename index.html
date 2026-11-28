@@ -2,7 +2,8 @@
 <html lang="zh-Hans">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#c8c4bc">
   <title>栖息地 · AI 原生公司构建情报·第一期</title>
   <link rel="stylesheet" href="css/talk.css">
 </head>
@@ -10,48 +11,59 @@
   <canvas id="c"></canvas>
 
   <div id="doc-layer">
-    <div id="doc-chrome">
-      <div id="doc-titlebar">
-        <div id="doc-dots"><i></i><i></i><i></i></div>
-        <div id="doc-filename">一人公司组织说明.docx</div>
-      </div>
-      <div id="doc-ribbon">
-        <span>文件</span><span class="on">开始</span><span>插入</span><span>页面布局</span><span>引用</span><span>审阅</span>
-      </div>
-    </div>
-    <div id="doc-stage">
-      <div id="page">
-        <div id="edit-frame"><span class="tl"></span><span class="tr"></span><span class="bl"></span><span class="br"></span><span class="tm"></span><span class="bm"></span></div>
-        <div id="cursor-caret" style="display:none"></div>
-        <div id="burst" aria-hidden="true"><em>栖息地</em></div>
-        <div class="p-head">
-          <div class="p-org">内部文件  ·  草稿</div>
-          <div class="p-date">2026-11-27</div>
+    <div id="doc-window">
+      <div id="doc-chrome">
+        <div id="doc-titlebar">
+          <div id="doc-dots"><i></i><i></i><i></i></div>
+          <div id="doc-filename">一人公司组织说明.docx</div>
         </div>
-        <h1 id="doc-h1">一人公司组织说明</h1>
-        <p class="p-sub" id="doc-sub">本季度目标：完成招聘，搭好部门，明确汇报关系。</p>
-        <h2>一、组织架构</h2>
-        <div id="orgchart">
-          <div class="ceo" id="box-ceo">创始人</div>
-          <div class="stem"></div>
-          <div class="bar"></div>
-          <div class="row">
-            <div class="vacant" id="v1">待招聘</div>
-            <div class="vacant" id="v2">待招聘</div>
-            <div class="vacant" id="v3">待招聘</div>
-            <div class="vacant" id="v4">待招聘</div>
+        <div id="doc-ribbon">
+          <span>文件</span><span class="on">开始</span><span>插入</span><span>页面布局</span><span>引用</span><span>审阅</span>
+        </div>
+      </div>
+      <div id="doc-stage">
+        <div id="page-fit">
+          <div id="page">
+            <div id="edit-frame"><span class="tl"></span><span class="tr"></span><span class="bl"></span><span class="br"></span><span class="tm"></span><span class="bm"></span></div>
+            <div id="cursor-caret" style="display:none"></div>
+            <div id="burst" aria-hidden="true"><em>栖息地</em></div>
+            <div class="p-head">
+              <div class="p-org">内部文件  ·  草稿</div>
+              <div class="p-date">2026-11-27</div>
+            </div>
+            <h1 id="doc-h1">一人公司组织说明</h1>
+            <p class="p-sub" id="doc-sub">本季度目标：完成招聘，搭好部门，明确汇报关系。</p>
+            <h2>一、组织架构</h2>
+            <div id="orgchart">
+              <div class="ceo" id="box-ceo">创始人</div>
+              <div class="stem"></div>
+              <div class="bar"></div>
+              <div class="row">
+                <div class="vacant" id="v1">待招聘</div>
+                <div class="vacant" id="v2">待招聘</div>
+                <div class="vacant" id="v3">待招聘</div>
+                <div class="vacant" id="v4">待招聘</div>
+              </div>
+            </div>
+            <h2>二、本季度工作计划</h2>
+            <ol id="doc-plan">
+              <li>启动招聘，补齐市场、交付、支持、工程四个方向的空缺。</li>
+              <li>设立部门，指定汇报线，按周召开全员会。</li>
+              <li>待编制到位后再讨论工具与流程。</li>
+            </ol>
+            <h2>三、编制</h2>
+            <p id="doc-headcount">创始人 1 人，待招聘 12 人。空缺未补齐前，不扩大业务范围。</p>
+            <div class="foot"><span>机密  ·  请勿外传</span><span>第 1 页</span></div>
           </div>
         </div>
-        <h2>二、本季度工作计划</h2>
-        <ol id="doc-plan">
-          <li>启动招聘，补齐市场、交付、支持、工程四个方向的空缺。</li>
-          <li>设立部门，指定汇报线，按周召开全员会。</li>
-          <li>待编制到位后再讨论工具与流程。</li>
-        </ol>
-        <h2>三、编制</h2>
-        <p id="doc-headcount">创始人 1 人，待招聘 12 人。空缺未补齐前，不扩大业务范围。</p>
-        <div class="foot"><span>机密  ·  请勿外传</span><span>第 1 页</span></div>
       </div>
+    </div>
+
+    <div id="desk-slip">
+      <div class="slip-kicker">栖息地</div>
+      <div class="slip-title">AI 原生公司构建情报 · 第一期</div>
+      <div class="slip-meta">覆盖窗口：约 2026-10 月中旬至 2026-11-27（美东时间）</div>
+      <div class="slip-go">点击或按 → 开始<span class="sep">·</span>A 自动播放<span class="sep">·</span>F 全屏<span class="sep">·</span>O 提纲<span class="sep">·</span>M 声音</div>
     </div>
   </div>
 
@@ -70,15 +82,6 @@
     </div>
   </div>
 
-  <div id="hint">
-    <div class="box">
-      <div class="name">栖息地</div>
-      <div class="meta">AI 原生公司构建情报 · 第一期</div>
-      <div class="meta">覆盖窗口：约 2026-10 月中旬至 2026-11-27（美东时间）</div>
-      <div class="go">点击或按 → 开始　·　A 自动播放　·　F 全屏　·　O 提纲　·　M 声音</div>
-    </div>
-  </div>
-
   <div id="hud">
     <div><b>栖息地</b>　<span id="hud-beat">1 / 16</span></div>
     <div class="keys">
@@ -89,8 +92,8 @@
       <button type="button" data-act="mute" id="btn-mute">M 声音</button>
       <button type="button" data-act="outline">O 提纲</button>
     </div>
-    <div id="progress"><i id="bar"></i></div>
   </div>
+  <div id="progress"><i id="bar"></i></div>
 
   <div id="outline"></div>
   <div id="fallback">
