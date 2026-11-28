@@ -1,0 +1,5 @@
+Fonts
+- Habitat Display / Serif / Sans / Mono: reused from the owner's earlier brief film/deck project.
+- Noto Sans CJK SC and Noto Serif CJK SC: Google Noto, SIL Open Font License 1.1.
+  Subsetted for this piece only (Regular and Bold).
+Three.js r160 is MIT licensed; see vendor/THREE_LICENSE.txt.
